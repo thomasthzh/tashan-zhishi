@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="auto" data-resolved-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" id="meta-theme-color" content="#F4F3EF">
+  <meta name="description" content="寻找值得借鉴的开发者、作品与 Agent。沿着来源探索，把认可的链接留在自己的收藏里。">
+  <title>他山之石，可以攻玉 · 开发者与作品收藏册</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="review.css">
+  <script defer src="catalog-data.js"></script>
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="is-booting">
+<a class="skip-link" href="#workspace">跳到目录</a>
+
+<header class="head" id="site-header">
+  <div class="head-top">
+    <a class="wordmark" href="#authors" aria-label="他山之石 · 返回开发者目录">
+      <span class="seal-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><rect class="frame" x="1" y="1" width="62" height="62" rx="4"/><path class="cut" d="M8 49 12 31 23 22 34 29 35 43 25 53 13 52Z"/><path class="cut" d="M39 6 54 15 56 32 44 47 38 37 39 18Z"/></svg>
+      </span>
+      <span class="wordmark-words"><strong>他山之石</strong><small>ARCHIVE · PUBLIC</small></span>
+    </a>
+
+    <div class="head-meta">
+      <button type="button" class="cmd-trigger" id="open-cmd-palette" aria-label="打开全局检索命令板 (⌘K)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <span class="cmd-trigger-text">检索</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <div class="theme-switch" role="group" aria-label="界面明暗主题">
+        <button type="button" data-theme-set="light" aria-pressed="false" title="浅色纸墨">纸</button>
+        <button type="button" data-theme-set="dark" aria-pressed="false" title="深色夜读">墨</button>
+        <button type="button" data-theme-set="auto" aria-pressed="true" title="跟随系统">自动</button>
+      </div>
+      <span class="head-total">收录 <b id="head-total">—</b> 条</span>
+      <a class="portable-link" href="开发者与作品收藏册.html" download>离线册 ↓</a>
+      <button type="button" class="mcp-entry-btn" id="open-mcp-panel" data-panel="mcp" aria-label="查看 Agent MCP 接入指南"><span class="mcp-entry-dot" aria-hidden="true"></span><span>MCP</span></button>
+      <button type="button" class="button ink" id="export-favorites" disabled>导出收藏</button>
+      <button type="button" class="mobile-tools" data-panel="transfer">导入 / 导出</button>
+    </div>
+  </div>
+
+  <div class="head-nav-bar" id="head-nav-bar">
+    <button type="button" class="nav-scroll-btn nav-prev" id="nav-scroll-prev" aria-label="向左滚动栏目" title="向左滚动栏目">‹</button>
+    <nav class="head-nav" id="head-nav" aria-label="主导航">
+      <a href="#authors" data-view="authors"><span class="head-no">01</span><span class="head-text">开发者</span><small id="nav-authors">414</small></a>
+      <a href="#software" data-view="software"><span class="head-no">02</span><span class="head-text">作品与仓库</span><small id="nav-software">1275</small></a>
+      <a href="#agents" data-view="agents"><span class="head-no">03</span><span class="head-text">Agent 专题</span><small id="nav-agents">68</small></a>
+      <a href="#learning" data-view="learning"><span class="head-no">04</span><span class="head-text">学习资料</span><small id="nav-learning">0</small></a>
+      <a href="#xhh" data-view="xhh"><span class="head-no">05</span><span class="head-text">小黑盒来源</span><small id="nav-xhh">0</small></a>
+      <a href="#signals" data-view="signals"><span class="head-no">06</span><span class="head-text">信息差平准</span><small id="nav-signals">0</small></a>
+      <a href="#ui-motion" data-view="ui-motion"><span class="head-no">07</span><span class="head-text">UI与动效学习</span><small id="nav-ui-motion">86</small></a>
+      <a href="#web-cases" data-view="web-cases"><span class="head-no">08</span><span class="head-text">成熟网站设计案例</span><small id="nav-web-cases">0</small></a>
+      <a href="#secops" data-view="secops"><span class="head-no">09</span><span class="head-text">网络安全与运维</span><small id="nav-secops">0</small></a>
+      <a href="#awesome" data-view="awesome"><span class="head-no">10</span><span class="head-text">Awesome 精选</span><small id="nav-awesome">0</small></a>
+      <a href="#software-craft" data-view="software-craft"><span class="head-no">11</span><span class="head-text">成熟软件设计</span><small id="nav-software-craft">0</small></a>
+      <a href="#jiahao-craft" data-view="jiahao-craft"><span class="head-no">12</span><span class="head-text">炫酷嘉豪交互设计</span><small id="nav-jiahao-craft">0</small></a>
+      <a href="#aigc" data-view="aigc"><span class="head-no">13</span><span class="head-text">AIGC 创作</span><small id="nav-aigc">0</small></a>
+      <a href="#games" data-view="games"><span class="head-no">14</span><span class="head-text">游戏开发</span><small id="nav-games">0</small></a>
+      <a href="#competitors" data-view="competitors"><span class="head-no">15</span><span class="head-text">竞品网站</span><small id="nav-competitors">0</small></a>
+      <a href="#favorites" data-view="favorites"><span class="head-no">16</span><span class="head-text">我的收藏</span><small id="nav-favorites-count">0</small></a>
+    </nav>
+    <button type="button" class="nav-scroll-btn nav-next" id="nav-scroll-next" aria-label="向右滚动栏目" title="向右滚动栏目">›</button>
+  </div>
+</header>
+
+<progress class="progress-rail" id="scroll-progress" max="1000" value="0" aria-hidden="true"></progress>
+
+<main id="main">
+  <section class="title-page archive-frame" aria-labelledby="page-title">
+    <span class="reg-mark reg-tl" aria-hidden="true"></span>
+    <span class="reg-mark reg-tr" aria-hidden="true"></span>
+    <span class="reg-mark reg-bl" aria-hidden="true"></span>
+    <span class="reg-mark reg-br" aria-hidden="true"></span>
+    <div class="title-text">
+      <p class="folio"><span class="archive-code-pill">CATALOGUE / PUBLIC</span><span id="folio-round">NO. 38</span> · <span id="folio-date">2026-11-14</span> · 私人收藏，公开探索</p>
+      <h1 id="page-title">他山之石，<br><em>可以攻玉。</em></h1>
+      <p id="page-intro" class="title-intro">从值得关注的人出发，发现他们真正做出来的东西。
+沿着来源探索，把认可的入口留给下一次灵感。</p>
+    </div>
+    <div class="title-aside">
+      <div class="title-aside-meta">
+        <dl class="title-facts">
+          <div><dt>开发者</dt><i class="leader"></i><dd id="stat-authors">414</dd></div>
+          <div><dt>作品与仓库</dt><i class="leader"></i><dd id="stat-software">1275</dd></div>
+          <div><dt>Agent 项目</dt><i class="leader"></i><dd id="stat-agents">68</dd></div>
+          <div><dt>学习资料</dt><i class="leader"></i><dd id="stat-learning">0</dd></div>
+          <div><dt>信息源</dt><i class="leader"></i><dd id="stat-signals">0</dd></div>
+          <div><dt>UI 与动效</dt><i class="leader"></i><dd id="stat-ui-motion">86</dd></div>
+          <div><dt>网站设计案例</dt><i class="leader"></i><dd id="stat-web-cases">0</dd></div>
+          <div><dt>网安与运维</dt><i class="leader"></i><dd id="stat-secops">0</dd></div>
+          <div><dt>Awesome 清单</dt><i class="leader"></i><dd id="stat-awesome">0</dd></div>
+          <div><dt>成熟软件设计</dt><i class="leader"></i><dd id="stat-software-craft">0</dd></div>
+          <div><dt>炫酷嘉豪交互</dt><i class="leader"></i><dd id="stat-jiahao-craft">0</dd></div>
+          <div><dt>竞品网站</dt><i class="leader"></i><dd id="stat-competitors">0</dd></div>
+        </dl>
+        <span class="seal" id="seal" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><rect class="frame" x="1" y="1" width="62" height="62" rx="4"/><rect class="frame inner" x="5" y="5" width="54" height="54" rx="2"/><path class="cut" d="M8 49 12 31 23 22 34 29 35 43 25 53 13 52Z"/><path class="cut" d="M39 6 54 15 56 32 44 47 38 37 39 18Z"/></svg>
+        </span>
+      </div>
+      <button type="button" class="masthead-date-card" id="masthead-date-card" aria-label="整理日期与归档轮次点阵徽章，点击切换日期与轮次视图" title="点击切换「整理日期 / 归档轮次」点阵视图">
+        <span class="masthead-date-issue" id="masthead-date-issue">第 39 轮</span>
+        <span class="masthead-canvas-wrap">
+          <span class="sr-only" id="masthead-date-sr">22</span>
+          <canvas id="masthead-dot-canvas" width="168" height="112" aria-hidden="true"></canvas>
+        </span>
+        <span class="masthead-date-ym" id="masthead-date-ym">2026 年 11 月</span>
+        <span class="masthead-date-sub" id="masthead-date-sub">星期日 · 切换轮次</span>
+      </button>
+    </div>
+    <p class="colophon" id="colophon">私人收藏 · 公开探索 · 收藏只存在你自己的浏览器里</p>
+  </section>
+
+  <section class="workspace" id="workspace" aria-label="可检索目录">
+    <div class="index-pane">
+      <div class="index-head">
+        <div class="section-head">
+          <span class="head-label" id="section-number">01 / PEOPLE</span>
+          <h2 id="section-title">发现开发者</h2>
+          <p id="section-note">从作品，认识创造它的人。</p>
+        </div>
+        <div class="index-tools">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="search" type="search" placeholder="搜索作者、作品、用途或仓库…" autocomplete="off" aria-label="搜索目录">
+            <kbd>/</kbd>
+          </label>
+          <label class="sort-box">
+            <span class="sr-only">结果排序</span>
+            <select id="sort">
+              <option value="newest" selected>最新收录（新）</option>
+              <option value="oldest">最早收录（旧）</option>
+              <option value="name">名称 A–Z（字母序）</option>
+              <option value="recommended">推荐顺序</option>
+              <option value="kind" hidden>按类型</option>
+              <option value="stars" hidden>按星标（高 → 低）</option>
+            </select>
+          </label>
+          <div class="view-mode-switch" role="group" aria-label="目录排版视图">
+            <button type="button" data-layout-opt="index" aria-pressed="true">密集索引</button>
+            <button type="button" data-layout-opt="bento" aria-pressed="false">Bento 展柜</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="facets" id="filters" aria-label="筛选条件"></nav>
+
+      <p class="freshness" id="freshness"></p>
+
+      <div class="index-meta">
+        <p id="result-count" role="status" aria-live="polite"></p>
+        <div class="index-meta-actions">
+          <button type="button" class="text-button" id="reset-filters">重置筛选 ↺</button>
+        </div>
+      </div>
+
+      <p id="storage-status" class="storage-status" hidden></p>
+
+      <div class="index-rail-wrap">
+        <progress class="thread-rail" id="thread-progress" max="1000" value="0" aria-hidden="true"></progress>
+        <ol class="index-list" id="results" data-layout="index" aria-label="目录结果"></ol>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <span class="empty-glyph" aria-hidden="true">◇</span>
+        <h3 id="empty-title">还没有找到结果</h3>
+        <p id="empty-description"></p>
+        <button type="button" class="button" id="empty-action">查看全部</button>
+      </div>
+
+      <nav class="pagination" id="pagination" aria-label="结果分页"></nav>
+    </div>
+
+    <aside class="card archive-frame" id="inspector" aria-label="条目详情" data-state="empty">
+      <div class="card-empty">
+        <p class="head-label">CATALOGUE CARD</p>
+        <h3>选一条，看看它从哪来</h3>
+        <p>每一条都记着来源、许可与核查日期。点开就能看到它凭什么被收进来。</p>
+      </div>
+    </aside>
+  </section>
+
+  <footer>
+    <div><strong>他山之石，可以攻玉。</strong><span id="footer-count"></span></div>
+    <p>收录是一条探索线索。来源与许可可查，认可由你决定。<button type="button" data-panel="about">了解整理方式 ↗</button><button type="button" data-panel="transfer">导入 / 导出 ↗</button><button type="button" data-action="bookmarks">导出全部书签 ↓</button></p>
+    <p class="running-foot"><span id="foot-folio">他山之石 · 收藏册</span><span id="foot-round"></span></p>
+  </footer>
+</main>
+
+
+<dialog id="cmd-dialog" class="cmd-dialog" closedby="any" aria-labelledby="cmd-dialog-title">
+  <div class="cmd-head">
+    <span class="archive-code-pill" id="cmd-dialog-title">COMMAND PALETTE · ⌘K</span>
+    <button type="button" class="icon-button" id="cmd-close" aria-label="关闭命令板">×</button>
+  </div>
+  <div class="cmd-search-wrap">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <input id="cmd-input" type="search" placeholder="直达开发者、作品、Agent 关键词或快捷动作…" autocomplete="off" aria-label="全局搜索指令">
+    <kbd>ESC</kbd>
+  </div>
+  <div class="cmd-results" id="cmd-results" role="listbox" aria-label="检索匹配结果"></div>
+</dialog>
+
+
+
+
+<dialog id="detail-dialog" closedby="any" aria-labelledby="detail-title">
+  <div class="detail-toolbar">
+    <button type="button" id="detail-back" class="text-button">← 返回结果</button>
+    <span id="detail-position"></span>
+    <button type="button" id="detail-close" class="icon-button" aria-label="关闭详情">×</button>
+  </div>
+  <div id="detail-content"></div>
+</dialog>
+
+<input type="file" id="import-file" accept=".html,.json,application/json,text/html" hidden>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+<div class="page-wipe" id="page-wipe" aria-hidden="true"></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden><span id="toast-text"></span><i class="toast-timer" aria-hidden="true"></i></div>
+<noscript><p>此目录需要 JavaScript 才能检索和保存收藏。可下载 catalog.json 查看原始资料。</p></noscript>
+</body>
+</html>

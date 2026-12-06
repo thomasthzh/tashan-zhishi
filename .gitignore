@@ -1,0 +1,28 @@
+# Build outputs & single-file merged catalog
+dist/
+dist-test/
+data/catalog.json
+
+# Collection caches & temporary files
+collect/cache/
+.tmp/
+*.tmp
+*.log
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
